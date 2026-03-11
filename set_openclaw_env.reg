@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Environment]
+"OPENCLAW_HOME"="E:\\aotoclaw"
+"OPENCLAW_USER_CONFIG"="E:\\aotoclaw\\.openclaw"
+"OPENCLAW_SKILLS_DIR"="E:\\aotoclaw\\.agents\\skills"

@@ -1,0 +1,11 @@
+@echo off
+REM 设置OpenClaw的工作目录到E�?set OPENCLAW_HOME=E:\autoclaw
+set OPENCLAW_WORKSPACE=E:\autoclaw
+set OPENCLAW_SKILLS_DIR=E:\autoclaw\.agents\skills
+
+REM 设置用户配置目录到E�?set OPENCLAW_USER_CONFIG=E:\autoclaw\.openclaw
+
+echo OpenClaw环境变量已设�?echo OPENCLAW_HOME=%OPENCLAW_HOME%
+echo OPENCLAW_WORKSPACE=%OPENCLAW_WORKSPACE%
+echo OPENCLAW_SKILLS_DIR=%OPENCLAW_SKILLS_DIR%
+echo OPENCLAW_USER_CONFIG=%OPENCLAW_USER_CONFIG%
